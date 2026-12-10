@@ -22,6 +22,10 @@ author_profile: true
 
 ### Talks and Posters at Conferences
 
+- *Classifying 5-Gaussoids with Exact Algebra and Rigorous Numerics*  
+  - [ALBATROSS 2026](https://albatross-2026.sciencesconf.org/?lang=en), Sorbonne Université, Paris — **1–4 September 2026** (talk) 
+
+
 - *Theoretical and Numerical Analysis of 3D Reconstruction Using Point and Line Incidences*  
   - International Conference in Computer Vision (ICCV), Paris — **October 2023** (poster)  
   - Applied Algebra Conference, Osnabrück — **September 2023** (poster)
